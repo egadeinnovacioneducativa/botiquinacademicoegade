@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etiquetas Botiquín Académico EGADE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Montserrat:wght@700;900&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+
+        .label-card {
+            width: 450px;
+            background: white;
+            border: 1px solid #e2e8f0;
+            padding: 20px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .egade-header {
+            font-family: 'Montserrat', sans-serif;
+            border-bottom: 4px solid #1e3a8a;
+        }
+
+        .pill-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+
+        .pill-dot {
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        @media print {
+            body { background: white; padding: 0; }
+            .no-print { display: none; }
+            .label-card { box-shadow: none; border: 1px solid #eee; margin-bottom: 40px; }
+        }
+    </style>
+</head>
+<body class="p-10 flex flex-col items-center gap-10">
+
+    <div class="no-print bg-blue-900 text-white p-4 rounded-lg mb-4 text-center">
+        <p class="font-bold">IMPRESIÓN DE ETIQUETAS - BOTIQUÍN ACADÉMICO</p>
+        <p class="text-xs">Sugerencia: Papel adhesivo o opalina de 200g</p>
+    </div>
+
+    <!-- ETIQUETA FRONTAL PARA EL FRASCO -->
+    <div class="label-card rounded-xl">
+        <div class="egade-header pb-2 mb-4">
+            <h1 class="text-2xl font-black text-blue-900 uppercase">Botiquín</h1>
+            <p class="text-[0.6rem] font-bold text-blue-600 tracking-widest uppercase">Transformación Académica 2026</p>
+        </div>
+
+        <div class="text-center mb-6">
+            <h2 class="text-lg font-black text-slate-800 uppercase leading-tight">Fórmulas para la <br>Planeación Estratégica</h2>
+            <p class="text-[0.55rem] text-slate-400 mt-1 italic font-semibold">Coadyuvante en procesos de Datathon, Ideaton y Valueton</p>
+        </div>
+
+        <div class="space-y-1">
+            <div class="pill-row">
+                <div class="pill-dot bg-blue-600"></div>
+                <p class="text-[0.65rem] font-bold text-slate-700">AZUL: Fijador de Datos (Razonamiento Lógico)</p>
+            </div>
+            <div class="pill-row">
+                <div class="pill-dot bg-orange-500"></div>
+                <p class="text-[0.65rem] font-bold text-slate-700">NARANJA: Suero de Empatía (F. Inspiradora)</p>
+            </div>
+            <div class="pill-row">
+                <div class="pill-dot bg-amber-400"></div>
+                <p class="text-[0.65rem] font-bold text-slate-700">AMARILLO: Boost de Innovación (OE6)</p>
+            </div>
+            <div class="pill-row">
+                <div class="pill-dot bg-emerald-500"></div>
+                <p class="text-[0.65rem] font-bold text-slate-700">VERDE: Resiliencia Operativa ($ Rentabilidad)</p>
+            </div>
+            <div class="pill-row">
+                <div class="pill-dot bg-red-600"></div>
+                <p class="text-[0.65rem] font-bold text-slate-700">ROJO: Antídoto de Statu Quo (Repensar)</p>
+            </div>
+        </div>
+
+        <div class="mt-6 border-t pt-4 flex justify-between items-center">
+            <div class="text-[0.5rem] font-bold text-slate-400 uppercase leading-tight">
+                Decanato Académico<br>EGADE Business School
+            </div>
+            <div class="text-2xl">🦆</div>
+        </div>
+    </div>
+
+    <!-- REVERSO / PROSPECTO MÉDICO -->
+    <div class="label-card rounded-xl bg-slate-50">
+        <div class="border-b-2 border-slate-200 pb-2 mb-4">
+            <h3 class="text-[0.6rem] font-black text-slate-400 uppercase tracking-widest">Prospecto de Uso</h3>
+        </div>
+
+        <div class="space-y-3 text-[0.6rem] text-slate-600 leading-relaxed">
+            <p><strong>INDICACIONES:</strong> Recomendado para directores con síntomas de parálisis por análisis, fatiga de datos o resistencia al cambio. Ayuda a mantener el enfoque en los objetivos <strong>OE4</strong> y <strong>OE6</strong>.</p>
+            
+            <p><strong>POSOLOGÍA ESTRATÉGICA:</strong></p>
+            <ul class="list-disc pl-4 space-y-1">
+                <li><strong>Datathon:</strong> 1 dosis azul si las brechas de calidad le nublan la vista.</li>
+                <li><strong>Ideaton:</strong> 1 naranja + 1 amarilla antes de diseñar el "Momento Wow".</li>
+                <li><strong>Valueton:</strong> Dosis verde ilimitada durante la discusión de rentabilidad.</li>
+                <li><strong>Emergencia:</strong> Use la roja si detecta que su propuesta es "más de lo mismo".</li>
+            </ul>
+
+            <p><strong>ADVERTENCIAS:</strong> No use este producto para ignorar la data histórica. Si los síntomas de <em>"siempre lo hemos hecho así"</em> persisten, consulte inmediatamente a su Decana Asociada Académica.</p>
+
+            <div class="mt-6 p-2 bg-white rounded border border-slate-200 text-center">
+                <p class="font-bold text-[0.5rem] uppercase">Lote: PLAN-2026-VALUETON | Exp: 13/Abril</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
